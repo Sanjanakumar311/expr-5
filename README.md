@@ -24,8 +24,9 @@ End the program.
 
 ## Program:
 
-## Developed by : POOJA P
-## Register number : 212224230195
+## Developed by : SANJANA K L
+## Register number : 212224230241
+
 
 ### 1. Smoothing Filters
 
